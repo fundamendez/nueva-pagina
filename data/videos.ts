@@ -115,6 +115,7 @@ export const CLASES: VideoItem[] = [
   { title: "Clase del 27-10-2026", source: "drive", fileId: "1jK4rNbmurqSaCzvqZDFaImxk0t4W5Jfo" },
   { title: "Clase del 03-11-2026", source: "drive", fileId: "15ct6XADNOrhQ1HYi1tZ5iJy2khU1x4Ka" },
   { title: "Clase del 05-11-2026", source: "drive", fileId: "1ieyd5U7V1KxEtkQcB-iR9HZwAvWpfjf5" },
+  { title: "Clase de consultas (repaso 1er recu 2do parcial)", source: "drive", fileId: "1cvYLxL0BI4oUCYjJz9yBktq3NyatMptF" },
 ];
 
 // This section is where the tutorials are uploaded.
